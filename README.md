@@ -1,0 +1,13 @@
+About This Portfolio
+
+In my current role as a C-Level Executive Assistant & Office Manager specializing in Corporate Event Planning at a fast-paced international technology company, I lead end-to-end planning and execution for a global portfolio of events. These include conferences, seminars, marketing activations, and community gatherings across Vietnam, South Korea, Thailand, Singapore, the UK, Spain, Norway, and the U.S.
+
+I manage the full lifecycle  from concept development, timelines, and KPI tracking to visas, itineraries, travel logistics, budgets, marketing coordination, merchandise, and vendor management. I regularly partner with Marketing and leadership teams to ensure events align with messaging and go-to-market priorities, and I track outcomes and insights to improve future execution. This work has given me exposure to technology and Web3-adjacent conference ecosystems and enterprise-facing audiences where credibility, precision, and relationship-building matter.
+
+Alongside external events, I’ve organized large-scale internal initiatives including executive off-sites, leadership summits, board meetings, and company retreats. Most recently, I planned a 2026 company trip for 200 employees to Bali, which was later canceled due to internal company decisions.
+
+Working across time zones, I collaborate with cross-functional teams spanning design, marketing, engineering, finance, and administration to ensure stakeholder alignment and seamless delivery. I’m comfortable acting as both project owner and proactive contributor anticipating needs, managing multiple concurrent events for diverse audiences, including senior leadership and external partners, and overseeing budgets exceeding $50K per event. I’m also known for supporting beyond my scope, assisting Finance, Legal, and HR with policy development, contract coordination, and aligning executive budgets with company OKRs. This curiosity about where my skills create the most value led me to focus my career on event strategy and execution.
+
+Previously, I served as Executive Assistant to the Ambassador at the Embassy of Mexico in Norway, organizing diplomatic meetings and high-level engagements while managing protocol, logistics, and vendor coordination. Earlier in my career, I spent nine years in public administration in Mexico City founding and leading Civil Protection departments across state ministries, overseeing safety and logistics for major public events of up to 100,000 attendees in collaboration with emergency services and authorities.
+
+This portfolio showcases selected work, processes, and experiences that reflect my approach to event planning structured, adaptable, people-focused, and grounded in delivering impactful outcomes.
